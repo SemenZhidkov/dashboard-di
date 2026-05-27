@@ -1,0 +1,23 @@
+.DS_Store
+public/.DS_Store
+public/data/fact_item.json
+public/data/plan_item.json
+public/data/custom_action_to_di_mapping_review.csv
+
+# Source/raw analysis inputs and generated diagnostics that should not be public.
+input/
+logs/
+reports/
+old_project/
+design_template/
+
+# Local/browser artifacts.
+*.png
+*.pdf
+
+# Dependency/build folders if they appear later.
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc

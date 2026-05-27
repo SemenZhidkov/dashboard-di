@@ -1,0 +1,189 @@
+{
+  "generated_at": "2026-05-21T21:56:28",
+  "source_file": "финальный_файл_для_анализа_сокращенный.xlsx",
+  "overview": {
+    "planned_slots": 327.0,
+    "covered_slots": 302.0,
+    "remaining_slots": 25.0,
+    "extra_fact_count": 30.0,
+    "original_full_plan_slots": 372.0,
+    "original_full_covered_slots": 321.0,
+    "original_full_remaining_slots": 51.0,
+    "excluded_from_adjusted_plan_slots": 45.0,
+    "adjusted_plan_basis": "Целевой план после исключения DI-016, DI-017, DI-024, DI-025, DI-038",
+    "fact_completion_ratio": 0.9235,
+    "original_plan_norm_minutes": 3981.1800000000007,
+    "original_plan_operations": 41,
+    "original_plan_goal_pairs": 109,
+    "adjusted_plan_slots_soft": 357.0,
+    "adjusted_plan_slots_methodology": 708.0,
+    "custom_review_queue": 239,
+    "required_remeasure_slots": 142,
+    "clean_measurement_count": 179,
+    "fact_measurement_count": 353,
+    "clean_measurement_ratio": 0.5071,
+    "clean_slot_completion_ratio": 0.5474,
+    "clean_normative_item_coverage_ratio": 0.1972,
+    "fact_duration_total": 2322.9400000000005,
+    "norm_duration_total": 4633.149999999997,
+    "time_delta_total_min": -2310.2099999999964,
+    "time_delta_total_percent": -0.4986,
+    "fact_duration_clean_total": 886.08,
+    "norm_duration_clean_total": 2058.6,
+    "time_delta_clean_total_min": -1172.52,
+    "time_delta_clean_total_percent": -0.5696,
+    "observed_content_fact_duration_total": 971.46,
+    "observed_content_norm_duration_total": 908.42,
+    "observed_content_time_delta_total_min": 63.04,
+    "observed_content_time_delta_total_percent": 0.0694,
+    "observed_content_ratio_clean": 1.0693952137,
+    "observed_content_ratio_all": 1.3481837158,
+    "observed_content_measurements_clean": 189,
+    "observed_content_measurements_all": 267,
+    "custom_actions_total": 271,
+    "custom_groups_total": 1,
+    "custom_items_inside_di_total": 270,
+    "critical_audit_count": 16,
+    "data_trust_score": 0.6487
+  },
+  "data_trust_components": {
+    "coverage_completeness_score": 0.9235,
+    "clean_measurement_score": 0.5071,
+    "norm_mapping_score": 0.7139,
+    "custom_resolution_score": 0.1181,
+    "audit_severity_score": 0.9712,
+    "comment_explainability_score": 0.6693
+  },
+  "dimensions": {
+    "credit_goals": [
+      {
+        "label": "ДДУ",
+        "count": 44,
+        "share": 0.3548
+      },
+      {
+        "label": "ГЖ",
+        "count": 40,
+        "share": 0.3226
+      },
+      {
+        "label": "ИЖС",
+        "count": 40,
+        "share": 0.3226
+      }
+    ],
+    "stages": [
+      {
+        "label": "КОД",
+        "count": 55,
+        "share": 0.4435
+      },
+      {
+        "label": "ФЛ",
+        "count": 30,
+        "share": 0.2419
+      },
+      {
+        "label": "ПИ",
+        "count": 30,
+        "share": 0.2419
+      },
+      {
+        "label": "ДОП",
+        "count": 9,
+        "share": 0.0726
+      }
+    ],
+    "process_blocks": [
+      {
+        "label": "Документы / проверки",
+        "count": 24,
+        "share": 0.1935
+      },
+      {
+        "label": "АПИКС / статусы / заполнение",
+        "count": 22,
+        "share": 0.1774
+      },
+      {
+        "label": "Коммуникации",
+        "count": 18,
+        "share": 0.1452
+      },
+      {
+        "label": "Вход заявки / заполнение",
+        "count": 13,
+        "share": 0.1048
+      },
+      {
+        "label": "Административная / нерегламентированная нагрузка",
+        "count": 12,
+        "share": 0.0968
+      },
+      {
+        "label": "Доработки / арбитраж",
+        "count": 9,
+        "share": 0.0726
+      },
+      {
+        "label": "Прочее",
+        "count": 6,
+        "share": 0.0484
+      },
+      {
+        "label": "Подготовка КОД / параметры сделки",
+        "count": 6,
+        "share": 0.0484
+      },
+      {
+        "label": "Сценарные операции сделки",
+        "count": 5,
+        "share": 0.0403
+      },
+      {
+        "label": "Онлайн сделка",
+        "count": 3,
+        "share": 0.0242
+      },
+      {
+        "label": "Процесс проверки корректности внесенных данных в АПИКС_Заявки",
+        "count": 3,
+        "share": 0.0242
+      },
+      {
+        "label": "Заполнение блока «Реквизиты получателя»",
+        "count": 3,
+        "share": 0.0242
+      }
+    ],
+    "custom_types": [
+      {
+        "label": "Кастомная операция внутри DI",
+        "count": 270,
+        "share": 0.9963
+      },
+      {
+        "label": "Кастомная группа",
+        "count": 1,
+        "share": 0.0037
+      }
+    ],
+    "audit_severity": [
+      {
+        "label": "Предупреждение",
+        "count": 489,
+        "share": 0.8795
+      },
+      {
+        "label": "Информация",
+        "count": 51,
+        "share": 0.0917
+      },
+      {
+        "label": "Критично",
+        "count": 16,
+        "share": 0.0288
+      }
+    ]
+  }
+}

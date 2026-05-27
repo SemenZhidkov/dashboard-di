@@ -1,0 +1,50 @@
+{
+  "status": "ok",
+  "checks": [
+    {
+      "check": "sum(adjusted plan slots) >= sum(adjusted covered slots)",
+      "status": "ok",
+      "actual": "327.0 >= 302.0"
+    },
+    {
+      "check": "adjusted remaining_slots equals capped planned minus covered",
+      "status": "ok",
+      "actual": "25.0 == 25.0"
+    },
+    {
+      "check": "adjusted plan row count after old_project exclusions",
+      "status": "ok",
+      "actual": 327.0,
+      "expected": 327
+    },
+    {
+      "check": "adjusted remaining_slot count after old_project exclusions",
+      "status": "ok",
+      "actual": 25,
+      "expected": 25
+    },
+    {
+      "check": "unique measurement_id fact_item equals fact_measurement rows",
+      "status": "ok",
+      "actual": "353 == 353"
+    },
+    {
+      "check": "remaining_slot row count",
+      "status": "ok",
+      "actual": 51,
+      "expected": 51
+    },
+    {
+      "check": "custom_action row count",
+      "status": "ok",
+      "actual": 271,
+      "expected": 271
+    },
+    {
+      "check": "audit_event row count",
+      "status": "ok",
+      "actual": 556,
+      "expected": 556
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "di-plan-fact-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:data": "python3 scripts/build_dashboard_data.py",
+    "dev": "python3 -m http.server 5173",
+    "export:pdf": "node scripts/export_pdf.mjs"
+  }
+}

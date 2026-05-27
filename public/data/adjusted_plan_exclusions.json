@@ -1,0 +1,167 @@
+[
+  {
+    "operation_id": "DI-016",
+    "operation_title": "Арбитраж доработок (ПМ)",
+    "stage": "ПИ",
+    "credit_goal_label": "ДДУ",
+    "planned_slots": 3.0,
+    "covered_slots": 1.0,
+    "remaining_slots": 2.0,
+    "planned_group_minutes_total": 67.47,
+    "reason": "Исключено из целевого плана по методике old_project"
+  },
+  {
+    "operation_id": "DI-016",
+    "operation_title": "Арбитраж доработок (ПМ)",
+    "stage": "ПИ",
+    "credit_goal_label": "ГЖ",
+    "planned_slots": 3.0,
+    "covered_slots": 3.0,
+    "remaining_slots": 0.0,
+    "planned_group_minutes_total": 67.47,
+    "reason": "Исключено из целевого плана по методике old_project"
+  },
+  {
+    "operation_id": "DI-016",
+    "operation_title": "Арбитраж доработок (ПМ)",
+    "stage": "ПИ",
+    "credit_goal_label": "ИЖС",
+    "planned_slots": 3.0,
+    "covered_slots": 1.0,
+    "remaining_slots": 2.0,
+    "planned_group_minutes_total": 67.47,
+    "reason": "Исключено из целевого плана по методике old_project"
+  },
+  {
+    "operation_id": "DI-017",
+    "operation_title": "Изучение нового материала получ. по почте (ПМ)",
+    "stage": "ДОП",
+    "credit_goal_label": "ДДУ",
+    "planned_slots": 3.0,
+    "covered_slots": 1.0,
+    "remaining_slots": 2.0,
+    "planned_group_minutes_total": 4.83,
+    "reason": "Исключено из целевого плана по методике old_project"
+  },
+  {
+    "operation_id": "DI-017",
+    "operation_title": "Изучение нового материала получ. по почте (ПМ)",
+    "stage": "ДОП",
+    "credit_goal_label": "ГЖ",
+    "planned_slots": 3.0,
+    "covered_slots": 0,
+    "remaining_slots": 3.0,
+    "planned_group_minutes_total": 4.83,
+    "reason": "Исключено из целевого плана по методике old_project"
+  },
+  {
+    "operation_id": "DI-017",
+    "operation_title": "Изучение нового материала получ. по почте (ПМ)",
+    "stage": "ДОП",
+    "credit_goal_label": "ИЖС",
+    "planned_slots": 3.0,
+    "covered_slots": 1.0,
+    "remaining_slots": 2.0,
+    "planned_group_minutes_total": 4.83,
+    "reason": "Исключено из целевого плана по методике old_project"
+  },
+  {
+    "operation_id": "DI-024",
+    "operation_title": "Арбитраж доработок (сделка)",
+    "stage": "КОД",
+    "credit_goal_label": "ДДУ",
+    "planned_slots": 3.0,
+    "covered_slots": 3.0,
+    "remaining_slots": 0.0,
+    "planned_group_minutes_total": 66.99,
+    "reason": "Исключено из целевого плана по методике old_project"
+  },
+  {
+    "operation_id": "DI-024",
+    "operation_title": "Арбитраж доработок (сделка)",
+    "stage": "КОД",
+    "credit_goal_label": "ГЖ",
+    "planned_slots": 3.0,
+    "covered_slots": 3.0,
+    "remaining_slots": 0.0,
+    "planned_group_minutes_total": 66.99,
+    "reason": "Исключено из целевого плана по методике old_project"
+  },
+  {
+    "operation_id": "DI-024",
+    "operation_title": "Арбитраж доработок (сделка)",
+    "stage": "КОД",
+    "credit_goal_label": "ИЖС",
+    "planned_slots": 3.0,
+    "covered_slots": 0,
+    "remaining_slots": 3.0,
+    "planned_group_minutes_total": 66.99,
+    "reason": "Исключено из целевого плана по методике old_project"
+  },
+  {
+    "operation_id": "DI-025",
+    "operation_title": "Изучение нового материала получ. по почте (сделка)",
+    "stage": "ДОП",
+    "credit_goal_label": "ДДУ",
+    "planned_slots": 3.0,
+    "covered_slots": 1.0,
+    "remaining_slots": 2.0,
+    "planned_group_minutes_total": 18.9,
+    "reason": "Исключено из целевого плана по методике old_project"
+  },
+  {
+    "operation_id": "DI-025",
+    "operation_title": "Изучение нового материала получ. по почте (сделка)",
+    "stage": "ДОП",
+    "credit_goal_label": "ГЖ",
+    "planned_slots": 3.0,
+    "covered_slots": 0,
+    "remaining_slots": 3.0,
+    "planned_group_minutes_total": 18.9,
+    "reason": "Исключено из целевого плана по методике old_project"
+  },
+  {
+    "operation_id": "DI-025",
+    "operation_title": "Изучение нового материала получ. по почте (сделка)",
+    "stage": "ДОП",
+    "credit_goal_label": "ИЖС",
+    "planned_slots": 3.0,
+    "covered_slots": 0,
+    "remaining_slots": 3.0,
+    "planned_group_minutes_total": 18.9,
+    "reason": "Исключено из целевого плана по методике old_project"
+  },
+  {
+    "operation_id": "DI-038",
+    "operation_title": "Подписание КОД и проверка итогового чек-листа от сотрудника ОИС",
+    "stage": "КОД",
+    "credit_goal_label": "ДДУ",
+    "planned_slots": 3.0,
+    "covered_slots": 2.0,
+    "remaining_slots": 1.0,
+    "planned_group_minutes_total": 6.779999999999999,
+    "reason": "Исключено из целевого плана по методике old_project"
+  },
+  {
+    "operation_id": "DI-038",
+    "operation_title": "Подписание КОД и проверка итогового чек-листа от сотрудника ОИС",
+    "stage": "КОД",
+    "credit_goal_label": "ГЖ",
+    "planned_slots": 3.0,
+    "covered_slots": 2.0,
+    "remaining_slots": 1.0,
+    "planned_group_minutes_total": 6.779999999999999,
+    "reason": "Исключено из целевого плана по методике old_project"
+  },
+  {
+    "operation_id": "DI-038",
+    "operation_title": "Подписание КОД и проверка итогового чек-листа от сотрудника ОИС",
+    "stage": "КОД",
+    "credit_goal_label": "ИЖС",
+    "planned_slots": 3.0,
+    "covered_slots": 1.0,
+    "remaining_slots": 2.0,
+    "planned_group_minutes_total": 6.779999999999999,
+    "reason": "Исключено из целевого плана по методике old_project"
+  }
+]

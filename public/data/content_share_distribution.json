@@ -1,0 +1,30 @@
+[
+  {
+    "content_share_bucket": "0-25%",
+    "rows": 48,
+    "fact_minutes": 212.4,
+    "selected_norm_minutes": 160.28,
+    "observed_ratio": 1.3251809334
+  },
+  {
+    "content_share_bucket": "25-50%",
+    "rows": 55,
+    "fact_minutes": 431.09,
+    "selected_norm_minutes": 328.89,
+    "observed_ratio": 1.3107421934
+  },
+  {
+    "content_share_bucket": "50-75%",
+    "rows": 38,
+    "fact_minutes": 465.63,
+    "selected_norm_minutes": 242.68,
+    "observed_ratio": 1.918699522
+  },
+  {
+    "content_share_bucket": "75-100%",
+    "rows": 126,
+    "fact_minutes": 847.89,
+    "selected_norm_minutes": 719.74,
+    "observed_ratio": 1.1780504071
+  }
+]
